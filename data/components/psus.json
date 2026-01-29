@@ -1,0 +1,140 @@
+[
+  {
+    "id": "psu-corsair-rm1000x",
+    "type": "psu",
+    "name": "Corsair RM1000x",
+    "brand": "Corsair",
+    "model": "RM1000x",
+    "price": 189,
+    "wattage": 1000,
+    "efficiency": "80+ Gold",
+    "modular": "Fully modular",
+    "formFactor": "ATX",
+    "connectors": {
+      "atx24pin": 1,
+      "eps8pin": 2,
+      "pcie8pin": 6,
+      "pcie12vhpwr": 1,
+      "sata": 14,
+      "molex": 4
+    },
+    "fanSize": 135,
+    "length": 160,
+    "imageUrl": "/components/psu-corsair.svg"
+  },
+  {
+    "id": "psu-seasonic-prime-1300",
+    "type": "psu",
+    "name": "Seasonic PRIME TX-1300",
+    "brand": "Seasonic",
+    "model": "PRIME TX-1300",
+    "price": 349,
+    "wattage": 1300,
+    "efficiency": "80+ Titanium",
+    "modular": "Fully modular",
+    "formFactor": "ATX",
+    "connectors": {
+      "atx24pin": 1,
+      "eps8pin": 2,
+      "pcie8pin": 8,
+      "pcie12vhpwr": 1,
+      "sata": 16,
+      "molex": 6
+    },
+    "fanSize": 135,
+    "length": 170,
+    "imageUrl": "/components/psu-seasonic.svg"
+  },
+  {
+    "id": "psu-evga-850-g7",
+    "type": "psu",
+    "name": "EVGA SuperNOVA 850 G7",
+    "brand": "EVGA",
+    "model": "SuperNOVA 850 G7",
+    "price": 149,
+    "wattage": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Fully modular",
+    "formFactor": "ATX",
+    "connectors": {
+      "atx24pin": 1,
+      "eps8pin": 2,
+      "pcie8pin": 4,
+      "pcie12vhpwr": 0,
+      "sata": 12,
+      "molex": 4
+    },
+    "fanSize": 135,
+    "length": 150,
+    "imageUrl": "/components/psu-evga.svg"
+  },
+  {
+    "id": "psu-be-quiet-750",
+    "type": "psu",
+    "name": "be quiet! Straight Power 12 750W",
+    "brand": "be quiet!",
+    "model": "Straight Power 12 750W",
+    "price": 139,
+    "wattage": 750,
+    "efficiency": "80+ Platinum",
+    "modular": "Fully modular",
+    "formFactor": "ATX",
+    "connectors": {
+      "atx24pin": 1,
+      "eps8pin": 1,
+      "pcie8pin": 4,
+      "pcie12vhpwr": 0,
+      "sata": 11,
+      "molex": 3
+    },
+    "fanSize": 135,
+    "length": 160,
+    "imageUrl": "/components/psu-bequiet.svg"
+  },
+  {
+    "id": "psu-corsair-sf750",
+    "type": "psu",
+    "name": "Corsair SF750 Platinum",
+    "brand": "Corsair",
+    "model": "SF750",
+    "price": 179,
+    "wattage": 750,
+    "efficiency": "80+ Platinum",
+    "modular": "Fully modular",
+    "formFactor": "SFX",
+    "connectors": {
+      "atx24pin": 1,
+      "eps8pin": 1,
+      "pcie8pin": 4,
+      "pcie12vhpwr": 0,
+      "sata": 8,
+      "molex": 2
+    },
+    "fanSize": 92,
+    "length": 100,
+    "imageUrl": "/components/psu-corsair.svg"
+  },
+  {
+    "id": "psu-thermaltake-650",
+    "type": "psu",
+    "name": "Thermaltake Smart 650W",
+    "brand": "Thermaltake",
+    "model": "Smart 650W",
+    "price": 59,
+    "wattage": 650,
+    "efficiency": "80+",
+    "modular": "Non-modular",
+    "formFactor": "ATX",
+    "connectors": {
+      "atx24pin": 1,
+      "eps8pin": 1,
+      "pcie8pin": 2,
+      "pcie12vhpwr": 0,
+      "sata": 6,
+      "molex": 4
+    },
+    "fanSize": 120,
+    "length": 140,
+    "imageUrl": "/components/psu-thermaltake.svg"
+  }
+]

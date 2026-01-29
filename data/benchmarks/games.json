@@ -1,0 +1,114 @@
+[
+  {
+    "id": "game-cyberpunk2077",
+    "name": "Cyberpunk 2077",
+    "genre": "RPG",
+    "year": 2020,
+    "gpuDemand": "very_high",
+    "cpuDemand": "high",
+    "baselineGpu": "RTX 3080",
+    "baselineFps": {
+      "1080p": { "low": 100, "medium": 85, "high": 70, "ultra": 55 },
+      "1440p": { "low": 75, "medium": 60, "high": 50, "ultra": 40 },
+      "4k": { "low": 45, "medium": 35, "high": 28, "ultra": 22 }
+    }
+  },
+  {
+    "id": "game-hogwarts",
+    "name": "Hogwarts Legacy",
+    "genre": "Action RPG",
+    "year": 2023,
+    "gpuDemand": "very_high",
+    "cpuDemand": "medium",
+    "baselineGpu": "RTX 3080",
+    "baselineFps": {
+      "1080p": { "low": 120, "medium": 95, "high": 75, "ultra": 60 },
+      "1440p": { "low": 90, "medium": 70, "high": 55, "ultra": 45 },
+      "4k": { "low": 55, "medium": 42, "high": 32, "ultra": 25 }
+    }
+  },
+  {
+    "id": "game-forza5",
+    "name": "Forza Horizon 5",
+    "genre": "Racing",
+    "year": 2021,
+    "gpuDemand": "high",
+    "cpuDemand": "medium",
+    "baselineGpu": "RTX 3080",
+    "baselineFps": {
+      "1080p": { "low": 180, "medium": 150, "high": 120, "ultra": 95 },
+      "1440p": { "low": 140, "medium": 115, "high": 90, "ultra": 70 },
+      "4k": { "low": 85, "medium": 70, "high": 55, "ultra": 45 }
+    }
+  },
+  {
+    "id": "game-eldenring",
+    "name": "Elden Ring",
+    "genre": "Action RPG",
+    "year": 2022,
+    "gpuDemand": "high",
+    "cpuDemand": "high",
+    "baselineGpu": "RTX 3080",
+    "baselineFps": {
+      "1080p": { "low": 140, "medium": 120, "high": 100, "ultra": 60 },
+      "1440p": { "low": 110, "medium": 90, "high": 75, "ultra": 55 },
+      "4k": { "low": 70, "medium": 55, "high": 45, "ultra": 35 }
+    }
+  },
+  {
+    "id": "game-valorant",
+    "name": "Valorant",
+    "genre": "FPS",
+    "year": 2020,
+    "gpuDemand": "low",
+    "cpuDemand": "high",
+    "baselineGpu": "RTX 3080",
+    "baselineFps": {
+      "1080p": { "low": 500, "medium": 400, "high": 350, "ultra": 300 },
+      "1440p": { "low": 400, "medium": 320, "high": 280, "ultra": 240 },
+      "4k": { "low": 280, "medium": 220, "high": 190, "ultra": 160 }
+    }
+  },
+  {
+    "id": "game-codmw3",
+    "name": "Call of Duty: MW3",
+    "genre": "FPS",
+    "year": 2023,
+    "gpuDemand": "high",
+    "cpuDemand": "high",
+    "baselineGpu": "RTX 3080",
+    "baselineFps": {
+      "1080p": { "low": 200, "medium": 160, "high": 130, "ultra": 100 },
+      "1440p": { "low": 150, "medium": 120, "high": 95, "ultra": 75 },
+      "4k": { "low": 90, "medium": 70, "high": 55, "ultra": 45 }
+    }
+  },
+  {
+    "id": "game-starfield",
+    "name": "Starfield",
+    "genre": "RPG",
+    "year": 2023,
+    "gpuDemand": "very_high",
+    "cpuDemand": "very_high",
+    "baselineGpu": "RTX 3080",
+    "baselineFps": {
+      "1080p": { "low": 100, "medium": 80, "high": 60, "ultra": 45 },
+      "1440p": { "low": 75, "medium": 60, "high": 45, "ultra": 35 },
+      "4k": { "low": 45, "medium": 35, "high": 25, "ultra": 20 }
+    }
+  },
+  {
+    "id": "game-baldursgate3",
+    "name": "Baldur's Gate 3",
+    "genre": "RPG",
+    "year": 2023,
+    "gpuDemand": "high",
+    "cpuDemand": "high",
+    "baselineGpu": "RTX 3080",
+    "baselineFps": {
+      "1080p": { "low": 140, "medium": 110, "high": 85, "ultra": 65 },
+      "1440p": { "low": 105, "medium": 80, "high": 60, "ultra": 48 },
+      "4k": { "low": 65, "medium": 50, "high": 38, "ultra": 28 }
+    }
+  }
+]
